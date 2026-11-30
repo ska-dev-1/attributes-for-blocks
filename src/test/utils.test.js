@@ -7,6 +7,12 @@ import {
 	addFilter,
 } from '@wordpress/hooks'
 
+import {
+	describe,
+	expect,
+	it,
+} from 'vitest'
+
 describe('renameProp()', () => {
 
 	const obj = {asd: 'qwe', foo: 'bar', baz: 'xed'}
